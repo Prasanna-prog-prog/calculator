@@ -1,0 +1,23 @@
+.calculator{
+  width: 320px;
+  background-color: brown;
+  border-radius: 10px;
+  padding: 30px;
+
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 10px;
+  align-items: center;
+}
+
+#display{
+  grid-column: span 4;
+}
+#zero{
+  grid-column: span 2;
+}
+
+button{
+  padding: 15px;
+  font-size: 18px;
+}
